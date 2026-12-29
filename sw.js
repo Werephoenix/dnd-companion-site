@@ -1,5 +1,5 @@
-// Companion service worker — generated at build (1798501139239). Hand-rolled, no deps.
-const CACHE = 'companion-1798501139239';
+// Companion service worker — generated at build (1798507896864). Hand-rolled, no deps.
+const CACHE = 'companion-1798507896864';
 const BASE = '/dnd-companion-site/';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll([BASE])).then(() => self.skipWaiting()));
